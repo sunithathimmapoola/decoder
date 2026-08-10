@@ -1,0 +1,6 @@
+Time = 0 ns  | Enable = 0 | A = 00 | Y = 0000
+Time = 10 ns | Enable = 1 | A = 00 | Y = 0001
+Time = 20 ns | Enable = 1 | A = 01 | Y = 0010
+Time = 30 ns | Enable = 1 | A = 10 | Y = 0100
+Time = 40 ns | Enable = 1 | A = 11 | Y = 1000
+Time = 50 ns | Enable = 0 | A = 00 | Y = 0000
